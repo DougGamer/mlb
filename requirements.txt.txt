@@ -1,0 +1,10 @@
+streamlit
+tweepy
+requests
+numpy
+pandas
+xgboost
+keras
+tensorflow
+plotly
+schedule
